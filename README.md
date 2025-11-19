@@ -105,14 +105,4 @@ Install using:
 -   Template for financial projects\
 -   Beginner-friendly data analysis resource
 
-## 🤝 Contributing
 
-Pull requests are welcome.
-
-## 📜 License
-
-MIT License.
-
-## 📧 Contact
-
-For questions or collaboration, feel free to reach out.
